@@ -1,0 +1,14 @@
+{
+  "name": "Serena·好奇学姐",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-bf16",
+  "seed_base": 20261218,
+  "generate_custom_voice": {
+    "language": "chinese",
+    "temperature": 0.65,
+    "stream": true,
+    "streaming_interval": 0.8,
+    "max_tokens": 420,
+    "speaker": "serena",
+    "instruct": "用标准普通话，像亲切的学姐，带着好奇心引导同学自己发现规律。语气轻柔，有思考的停顿，提问时微微上扬，讲到答案时带一点惊喜。"
+  }
+}

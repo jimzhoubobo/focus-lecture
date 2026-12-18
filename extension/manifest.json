@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "专注听课",
+  "version": "0.3.1",
+  "description": "本机中文配音与双语字幕，保留微积分课程弱配乐。",
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/video/*",
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "video.js",
+        "player.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "专注听课 · 如何开启配音",
+    "default_popup": "help.html"
+  }
+}
